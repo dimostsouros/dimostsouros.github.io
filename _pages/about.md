@@ -16,6 +16,13 @@ I am currently an Assistant Professor at the Department of Statistics of the Uni
 I studied Informatics and Telecommunications Engineering at the University of Western Macedonia, Kozani, Greece. After receiving my diploma, I continued doing my Ph.D. on the integration of Constraint Programming and Machine Learning for assisting in the modeling process using learning techniques, with my supervisor being Prof. Kostas Stergiou. I received my Ph.D. from the Department of Electrical and Computer Engineering of the University of Western Macedonia, in 2021. During my Ph.D., I worked as a researcher on several research projects.
 
 
+News
+======
+{% include news-list.html limit=4 %}
+
+<p class="news__more"><a href="/news/">All news &rarr;</a></p>
+
+
 Research Interests and Expertise
 ======
 My research interests include diverse fields of research in Artificial Intelligence, being mainly focused on Constraint Programming and Machine Learning. I am highly interested in constraint-based reasoning techniques for solving hard combinatorial problems in AI, while also being intrigued by the capabilities of learning in AI. Importantly, I am interested in the integration of the reasoning and learning paradigms, having a strong interest on modern constraint solving approaches that learn from the user and the environment and are able to explain the decisions made. I have a strong interest on rich interactive techniques between users and solvers, focusing on a more human-aware approach to the solving process.

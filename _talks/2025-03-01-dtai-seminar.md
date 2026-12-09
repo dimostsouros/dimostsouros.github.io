@@ -6,6 +6,7 @@ permalink: /talks/2025-03-01-dtai-seminar
 venue: "DTAI Seminars, KU Leuven"
 excerpt_separator: <!--more-->
 date: 2025-03-01
+date_precision: month  # exact day unknown; only month and year are shown
 location: "Leuven, Belgium"
 ---
 

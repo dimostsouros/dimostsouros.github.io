@@ -39,3 +39,15 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+
+/* News list (homepage and /news/) */
+.news__heading { margin: 1em 0 0.4em; }
+.news__list { margin-top: 0; padding-left: 1.2em; }
+.news__item { margin-bottom: 0.45em; }
+.news__date { display: inline-block; min-width: 5.5em; font-weight: bold; color: $gray; }
+.news__item--upcoming .news__date { color: $link-color; }
+.news__details { margin: 0.2em 0 0.6em 5.5em; font-size: 0.9em; color: $dark-gray; }
+.news__details p { margin: 0; }
+.news__more { font-size: 0.9em; }
+.news__pinned { margin: 0.5em 0 1em; }
+.news__pinned .news__date { color: $link-color; }

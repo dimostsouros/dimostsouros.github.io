@@ -1,0 +1,129 @@
+# News items, shown on /news/ and (latest few) on the homepage.
+# Add new items anywhere; they are sorted by date automatically.
+# Items dated after the site's build time are listed under "Upcoming".
+#   date:    YYYY-MM-DD (only month and year are displayed)
+#   text:    one or two sentences, Markdown links allowed (shown everywhere)
+#   details: optional longer text, shown only on the News page
+#   pinned:  true to always show the item at the top, highlighted (label: text shown instead of the date)
+
+# ---------- Upcoming ----------
+- date: 2027-06-07
+  text: >-
+    I am the General Chair of the ACP Summer School 2027 on Human-Centered Constraint Solving,
+    in Thessaloniki, Greece, 7–11 June 2027.
+
+- date: 2027-02-16
+  text: >-
+    Tutorial on LLMs for Constraint Modelling at AAAI-27 in Montréal, together with Tias Guns
+    and Serdar Kadıoğlu ([tutorial website](https://sites.google.com/view/aaai27-llm-con)).
+  details: >-
+    The tutorial gives an overview of using LLMs as modelling assistants for discrete and continuous
+    optimization: model generation pipelines, in-context learning, self-reflection and agentic approaches,
+    fine-tuning, and how to evaluate generated models. It builds on our IJCAI-ECAI 2026 tutorial and on the
+    community formed around the AAAI Bridge on Constraint Programming and Machine Learning.
+
+- date: 2027-02-16
+  text: >-
+    Presenting our survey [Combining Constraint Programming and Machine Learning](/publication/2025-12-01-Combining-Constraint-Programming-and-Machine-Learning)
+    at the AAAI-27 Bridge on Constraint Programming and Machine Learning (CPML), together with Gilles Pesant and Tias Guns.
+
+# ---------- Past ----------
+- date: 2026-12-04
+  text: >-
+    Gave a [guest lecture on LLMs for Constraint Modelling](/talks/2026-12-04-kul-constraint-solving)
+    in the Constraint Solving course at KU Leuven.
+
+- date: 2026-09-01
+  text: >-
+    Started as Assistant Professor at the Department of Statistics of the University of Western Macedonia.
+  details: >-
+    This semester I teach Artificial Intelligence I and Algorithms, as well as Databases in the MSc in
+    Applied Data Science, and I continue my research in the IsOpt Lab on constraint acquisition and
+    LLMs for constraint modelling.
+
+- date: 2026-08-17
+  text: >-
+    Co-presented the [IJCAI-ECAI 2026 tutorial on LLMs for Constraint Modelling](/talks/2026-08-17-ijcai26-tutorial)
+    in Bremen, with Tias Guns and Serdar Kadıoğlu.
+
+- date: 2026-07-30
+  text: >-
+    New preprint: [LLM-Guided Evolutionary Search for Constraint Model Reformulation to Improve Solver Efficiency](/publication/2026-07-30-LLM-Guided-Evolutionary-Search-for-Constraint-Model-Reformulation-to-Improve-Solver-Efficiency).
+
+- date: 2026-07-19
+  text: >-
+    Co-chaired the 2nd Workshop on LLMs Meet Constraint Solving (LLM-Solve 2026) at CP 2026 / FLoC 2026 in Lisbon,
+    and presented [ML-based generalization queries](/talks/2026-07-19-modref26) at ModRef 2026.
+
+- date: 2026-05-26
+  text: >-
+    Gave an invited talk on [benchmarking and evaluating LLMs for constraint modelling](/talks/2026-05-26-cpaior26-masterclass)
+    at the CPAIOR 2026 Masterclass in Rabat.
+
+- date: 2026-05-15
+  text: >-
+    Our paper [Machine Learning-Guided Interactive Constraint Acquisition](/publication/2026-05-15-Machine-Learning-Guided-Interactive-Constraint-Acquisition)
+    was published in the Journal of Artificial Intelligence Research (JAIR).
+
+- date: 2026-02-01
+  pinned: true          # always shown at the top of the news list
+  label: Project
+  text: >-
+    Our HFRI-funded research project [ML4CA](https://ml4ca.uowm.gr/) (Learning to Learn in Interactive
+    Constraint Acquisition), running from 2026 to 2028.
+
+- date: 2025-12-05
+  text: >-
+    Gave a [guest lecture on constraint acquisition](/talks/2025-12-05-kul-constraint-solving)
+    in the Constraint Solving course at KU Leuven.
+
+- date: 2025-12-03
+  text: >-
+    Our paper [Solver-Free Decision-Focused Learning for Linear Optimization Problems](/publication/2025-12-03-Solver-Free-Decision-Focused-Learning-for-Linear-Optimization-Problems)
+    appeared at NeurIPS 2025.
+
+- date: 2025-10-25
+  text: >-
+    Our paper [CP-Bench: Evaluating Large Language Models for Constraint Modelling](/publication/2025-10-25-CP-Bench-Evaluating-Large-Language-Models-for-Constraint-Modelling)
+    appeared at ECAI 2025.
+
+- date: 2025-10-01
+  text: >-
+    Joined the University of Western Macedonia as Lecturer and Researcher in the IsOpt Lab.
+
+- date: 2025-08-11
+  text: >-
+    Co-organized the 1st Workshop on LLMs Meet Constraint Solving (LLM-Solve 2025) at CP 2025 in Glasgow.
+
+- date: 2025-02-26
+  text: >-
+    At AAAI 2025 in Philadelphia, I gave a [tutorial on constraint acquisition](/talks/2025-02-26-cpml25-tutorial)
+    at the CPML Bridge and presented our paper on [generalizing constraint models](/publication/2025-02-28-Generalizing-Constraint-Models-in-Constraint-Acquisition-AAAI).
+
+- date: 2024-10-19
+  text: >-
+    Co-presented the [Explainable Constraint Solving tutorial](/talks/2024-10-19-ecai24-tutorial) at ECAI 2024
+    in Santiago de Compostela.
+
+- date: 2024-09-05
+  text: >-
+    Presented a [tutorial on constraint acquisition](/talks/2024-09-05-cp24) at CP 2024 in Girona.
+
+- date: 2024-02-22
+  text: >-
+    At AAAI 2024 in Vancouver, I presented our paper [Learning to Learn in Interactive Constraint Acquisition](/publication/2024-02-22-Learning-to-learn-in-interactive-constraint-acquisition)
+    and gave an [invited talk on LLMs for constraint programming](/talks/2024-02-21-cpml24) at the CPML Bridge.
+
+- date: 2023-08-29
+  text: >-
+    Co-presented the [Explainable Constraint Solving tutorial](/talks/2023-08-29-tutorial-cp) at CP 2023 in Toronto,
+    and presented our paper on [guided bottom-up interactive constraint acquisition](/talks/2023-08-29-cp23).
+
+- date: 2023-07-14
+  text: >-
+    Lectured on [constraint acquisition](/talks/2023-07-14-ACP-Summer-School) at the ACP Summer School 2023
+    on Machine Learning for Constraint Programming in Leuven.
+
+- date: 2022-10-01
+  text: >-
+    Started as a Postdoctoral Researcher in the DTAI group at KU Leuven, working with Tias Guns.

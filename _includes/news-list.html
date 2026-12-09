@@ -1,0 +1,56 @@
+{%- comment -%}
+  News list. Parameters:
+    limit   - number of past items to show (default: all)
+    details - true to show the optional "details" text
+    by_year - true to group past items under year headings
+  Items with "pinned: true" are always shown first, in a highlighted box.
+  Items dated after the build time are shown next, under "Upcoming".
+{%- endcomment -%}
+{%- assign now = site.time | date: "%s" | plus: 0 -%}
+{%- assign items_asc = site.data.news | sort: "date" -%}
+{%- assign items_desc = items_asc | reverse -%}
+{%- assign limit = include.limit | default: 10000 | plus: 0 -%}
+{%- assign has_upcoming = false -%}
+{%- for item in items_asc -%}{%- assign t = item.date | date: "%s" | plus: 0 -%}{%- if t > now -%}{%- assign has_upcoming = true -%}{%- endif -%}{%- endfor -%}
+<div class="news">
+{%- for item in items_desc -%}
+{%- if item.pinned %}
+<div class="notice--info news__pinned"><span class="news__date">{{ item.label | default: "Pinned" }}</span> {{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% if include.details and item.details %}<div class="news__details">{{ item.details | markdownify }}</div>{% endif %}</div>
+{%- endif -%}
+{%- endfor -%}
+{%- if has_upcoming %}
+<h3 class="news__heading">Upcoming</h3>
+<ul class="news__list">
+{%- for item in items_asc -%}
+{%- assign t = item.date | date: "%s" | plus: 0 -%}
+{%- if t > now and item.pinned != true %}
+<li class="news__item news__item--upcoming"><span class="news__date">{{ item.date | date: "%b %Y" }}</span> {{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% if include.details and item.details %}<div class="news__details">{{ item.details | markdownify }}</div>{% endif %}</li>
+{%- endif -%}
+{%- endfor %}
+</ul>
+{%- endif %}
+{%- if include.by_year != true %}
+<h3 class="news__heading">Recent</h3>
+<ul class="news__list">
+{%- endif -%}
+{%- assign shown = 0 -%}
+{%- assign current_year = "" -%}
+{%- for item in items_desc -%}
+{%- assign t = item.date | date: "%s" | plus: 0 -%}
+{%- assign skip = false -%}{%- if item.pinned and include.by_year != true -%}{%- assign skip = true -%}{%- endif -%}
+{%- if t <= now and shown < limit and skip == false -%}
+{%- assign year = item.date | date: "%Y" -%}
+{%- if include.by_year and year != current_year -%}
+{%- if current_year != "" %}
+</ul>
+{%- endif %}
+<h3 class="news__heading">{{ year }}</h3>
+<ul class="news__list">
+{%- assign current_year = year -%}
+{%- endif %}
+<li class="news__item"><span class="news__date">{{ item.date | date: "%b %Y" }}</span> {{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% if include.details and item.details %}<div class="news__details">{{ item.details | markdownify }}</div>{% endif %}</li>
+{%- assign shown = shown | plus: 1 -%}
+{%- endif -%}
+{%- endfor %}
+</ul>
+</div>

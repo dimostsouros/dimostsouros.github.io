@@ -6,6 +6,7 @@ permalink: /talks/2023-11-01-leuvenai-tutorial
 venue: "Leuven.AI Junior Researchers' Day"
 excerpt_separator: <!--more-->
 date: 2023-11-01
+date_precision: month  # exact day unknown; only month and year are shown
 location: "Leuven, Belgium"
 ---
 
